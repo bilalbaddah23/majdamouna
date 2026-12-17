@@ -1,50 +1,122 @@
 {
   "brand": "Majdamouna",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=majdamouna",
+  "category": "Citrus preserves",
+  "tagline": "Ginger meets citrus",
+  "intro": "Compare pomelo, lemon and kumquat jams, each with a little ginger. Save your favourites for breakfast.",
+  "about": "Majdamouna offers jams and olive oil, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/strawberry-mint-jam-jar-majdamouna.jpg",
+  "story": "/images/olive-oil-bottle-majdamouna.jpg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Strawberry Mint Jam (Jar) \u2013 Majdamouna",
-      "url": "https://madebynaturelb.com/shop/strawberry-mint-jam-jar-majdamouna/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3515643929-scaled.jpg",
-      "price": "7.50",
-      "file": "strawberry-mint-jam-jar-majdamouna.jpg"
+      "id": "strawberry-mint-jam-jar",
+      "name": "Strawberry Mint Jam (Jar)",
+      "collection": "Jams",
+      "audience": "Discover",
+      "family": "",
+      "description": "Strawberry Mint Jam (Jar), from Majdamouna. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 7.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/strawberry-mint-jam-jar-majdamouna.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/strawberry-mint-jam-jar-majdamouna/"
     },
     {
-      "title": "Olive Oil (Bottle) \u2013 Majdamouna",
-      "url": "https://madebynaturelb.com/shop/olive-oil-bottle-majdamouna/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3515610257-scaled.jpg",
-      "price": "11.00",
-      "file": "olive-oil-bottle-majdamouna.jpg"
+      "id": "olive-oil-bottle",
+      "name": "Olive Oil (Bottle)",
+      "collection": "Olive oil",
+      "audience": "Discover",
+      "family": "",
+      "description": "Olive Oil (Bottle), from Majdamouna. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 11.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/olive-oil-bottle-majdamouna.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/olive-oil-bottle-majdamouna/"
     },
     {
-      "title": "Ginger Pomelo Jam (Jar) \u2013 Majdamouna",
-      "url": "https://madebynaturelb.com/shop/ginger-pomelo-jam-jar-majdamouna/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3515595588-scaled.jpg",
-      "price": "4.00",
-      "file": "ginger-pomelo-jam-jar-majdamouna.jpg"
+      "id": "ginger-pomelo-jam-jar",
+      "name": "Ginger Pomelo Jam (Jar)",
+      "collection": "Jams",
+      "audience": "Discover",
+      "family": "",
+      "description": "Ginger Pomelo Jam (Jar), from Majdamouna. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/ginger-pomelo-jam-jar-majdamouna.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/ginger-pomelo-jam-jar-majdamouna/"
     },
     {
-      "title": "Ginger Orange Jam (Jar) \u2013 Majdamouna",
-      "url": "https://madebynaturelb.com/shop/ginger-orange-jam-jar-majdamouna/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3515595623-scaled.jpg",
-      "price": "4.00",
-      "file": "ginger-orange-jam-jar-majdamouna.jpg"
+      "id": "ginger-orange-jam-jar",
+      "name": "Ginger Orange Jam (Jar)",
+      "collection": "Jams",
+      "audience": "Discover",
+      "family": "",
+      "description": "Ginger Orange Jam (Jar), from Majdamouna. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/ginger-orange-jam-jar-majdamouna.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/ginger-orange-jam-jar-majdamouna/"
     },
     {
-      "title": "Ginger Lemon Jam (Jar) \u2013 Majdamouna",
-      "url": "https://madebynaturelb.com/shop/ginger-lemon-jam-jar-majdamouna/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3515571997-scaled.jpg",
-      "price": "5.00",
-      "file": "ginger-lemon-jam-jar-majdamouna.jpg"
+      "id": "ginger-lemon-jam-jar",
+      "name": "Ginger Lemon Jam (Jar)",
+      "collection": "Jams",
+      "audience": "Discover",
+      "family": "",
+      "description": "Ginger Lemon Jam (Jar), from Majdamouna. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 5.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/ginger-lemon-jam-jar-majdamouna.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/ginger-lemon-jam-jar-majdamouna/"
     },
     {
-      "title": "Ginger Kumquat Jam (Jar) \u2013 Majdamouna",
-      "url": "https://madebynaturelb.com/shop/ginger-kumquat-jam-jar-majdamouna/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3515590581-scaled.jpg",
-      "price": "6.00",
-      "file": "ginger-kumquat-jam-jar-majdamouna.jpg"
+      "id": "ginger-kumquat-jam-jar",
+      "name": "Ginger Kumquat Jam (Jar)",
+      "collection": "Jams",
+      "audience": "Discover",
+      "family": "",
+      "description": "Ginger Kumquat Jam (Jar), from Majdamouna. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/ginger-kumquat-jam-jar-majdamouna.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/ginger-kumquat-jam-jar-majdamouna/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=majdamouna"
+  "services": [],
+  "branches": []
 }
